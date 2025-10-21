@@ -1,0 +1,23 @@
+@media (max-width: 38em) {
+  fieldset {
+    padding: 0.5rem;
+  }
+
+  .center-first {
+    text-align: center;
+    font-size: 1rem;
+  }
+
+  .center-second {
+    font-size: 0.5rem;
+  }
+}
+
+@media (max-width: 950px) {
+  .center-first {
+    padding: 1rem;
+  }
+  .center-second {
+    padding: 0.5rem;
+  }
+}

@@ -1,0 +1,46 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.center-first {
+  margin-top: 2rem;
+  font-size: 2rem;
+}
+
+.center-second {
+  font-size: 1rem;
+}
+
+.reg {
+  width: 200px;
+  height: 30px;
+}
+
+.select {
+  width: 100px;
+}
+form {
+  margin-left: 1rem;
+}
+
+button {
+  margin-top: 0.7rem;
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border: none;
+  cursor: pointer;
+  background-color: whitesmoke;
+}
+
+button:hover {
+  background-color: rgba(0, 0, 0, 0.082);
+}
+
+.button {
+  border: none;
+  font-size: 1rem;
+  background-color: whitesmoke;
+  color: black;
+}
